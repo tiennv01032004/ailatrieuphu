@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎮 Web Game: Ai Là Triệu Phú
 
-## Getting Started
+## 📌 Giới thiệu
 
-First, run the development server:
+Đây là dự án web game mô phỏng chương trình truyền hình nổi tiếng **"Ai Là Triệu Phú"**. Người chơi sẽ trả lời các câu hỏi trắc nghiệm với độ khó tăng dần để giành được số tiền thưởng cao nhất.
+
+## 🚀 Tính năng chính
+
+- 🎯 Hệ thống câu hỏi nhiều cấp độ (dễ → khó)
+- 💡 3 quyền trợ giúp:
+  - 50:50
+  - Hỏi ý kiến khán giả
+  - Gọi điện cho người thân
+- 💰 Hiển thị số tiền thưởng theo từng mốc
+
+## 🛠️ Công nghệ sử dụng
+
+- Frontend: HTML, CSS, JavaScript/TypeScript, NextJS, Material UI, TailwindCSS, Redux Toolkit
+- Backend: Supabase
+- API: Open Trivia DB
+
+## 📂 Cấu trúc thư mục
+
+```
+└── ailatrieuphu/
+    ├── app/
+    │   ├── home
+    │   └── play
+    ├── components
+    ├── constants
+    ├── helper
+    ├── libs
+    ├── public
+    └── store
+```
+
+## ⚙️ Cài đặt và chạy dự án
+
+### 1. Clone repository
+
+```bash
+git https://github.com/tiennv01032004/ailatrieuphu.git
+cd ailatrieuphu
+```
+
+### 2. Cài đặt dependencies
+
+```bash
+npm install
+```
+
+### 3. Chạy dự án
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Mở trình duyệt tại:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎮 Cách chơi
 
-## Learn More
+1. Nhấn "Bắt đầu"
+2. Chọn đáp án đúng cho mỗi câu hỏi
+3. Sử dụng quyền trợ giúp khi cần
+4. Trả lời càng nhiều câu càng tốt để đạt giải thưởng cao nhất
 
-To learn more about Next.js, take a look at the following resources:
+## 📸 Live Demo
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+https://altpvn.vercel.app/
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📌 TODO
 
-## Deploy on Vercel
+- [ ] Thêm đăng nhập người chơi
+- [ ] Bảng xếp hạng online
+- [ ] Thêm nhiều bộ câu hỏi
+- [ ] Hỗ trợ đa ngôn ngữ
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 Giấy phép
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Dự án sử dụng giấy phép MIT.
