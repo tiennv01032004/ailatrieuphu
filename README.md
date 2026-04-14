@@ -49,7 +49,16 @@ cd ailatrieuphu
 npm install
 ```
 
-### 3. Chạy dự án
+### 3. Cấu hình môi trường (.env.local)
+
+Tạo file .env.local ở thư mục gốc và thêm:
+
+```bash
+NEXT_PUBLIC_SUPABASE_URL=your-supabase-url
+NEXT_PUBLIC_SUPABASE_KEY=your-supabase-key
+```
+
+### 4. Chạy dự án
 
 ```bash
 npm run dev
