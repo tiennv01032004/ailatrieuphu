@@ -1,12 +1,4 @@
-import he from "he";
 import Swal from "sweetalert2";
-
-export const translateText = async (text: string) => {
-  // 1. Giải mã HTML Entities trước (biến &#039; thành ', &amp; thành &)
-  const cleanText = he.decode(text);
-
-  return cleanText; // Nếu lỗi thì trả về tiếng Anh gốc
-};
 
 export const getRandom = (number: number) => {
   return Math.floor(Math.random() * number);
@@ -21,30 +13,13 @@ export const shuffleArray = (array: any[]) => {
   return shuffled;
 };
 
-export const translateWithLingva = async (text: string) => {
-  const cleanText = he.decode(text);
-  const encodedText = encodeURIComponent(cleanText);
-
-  // Sử dụng một public instance của Lingva
-  const url = `https://lingva.ml/api/v1/en/vi/${encodedText}`;
-
-  try {
-    const response = await fetch(url);
-    const data = await response.json();
-    return data.translation; // Lingva trả về kết quả rất gọn
-  } catch (error) {
-    console.error("Lingva error:", error);
-    return cleanText;
-  }
-};
-
 // helper/index.ts
 export const notifySuccess = () => {
   return Swal.fire({
     title: "Chính xác!",
     text: "Bạn đã vượt qua câu hỏi này. Bạn có muốn tiếp tục chơi để kiếm thêm tiền thưởng không?",
     icon: "success",
-    showCancelButton: true, // Thêm nút dừng lại
+    showCancelButton: true,
     confirmButtonText: "Tiếp tục chơi",
     cancelButtonText: "Dừng cuộc chơi",
     confirmButtonColor: "#3085d6",
@@ -107,7 +82,11 @@ export const notifyQuit = (money: string) => {
   });
 };
 
-export const showGameHelp = (loadingTitle, finalTitle, finalMessage) => {
+export const showGameHelp = (
+  loadingTitle: string,
+  finalTitle: string,
+  finalMessage: string,
+) => {
   Swal.fire({
     title: loadingTitle,
     html: "Vui lòng chờ trong giây lát...",

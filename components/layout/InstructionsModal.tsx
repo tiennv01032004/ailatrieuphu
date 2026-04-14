@@ -70,16 +70,7 @@ export default function InstructionsModal({
         maxWidth="sm"
         fullWidth
         scroll="paper"
-        PaperProps={{
-          sx: {
-            bgcolor: "#0a0a3a",
-            color: "white",
-            borderRadius: 3,
-            border: "2px solid #5c6bc0",
-            backgroundImage:
-              "linear-gradient(rgba(255,255,255,0.05), rgba(255,255,255,0))",
-          },
-        }}
+        
       >
         <DialogTitle
           sx={{ m: 0, p: 2, textAlign: "center", fontWeight: "bold" }}
